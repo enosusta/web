@@ -60,3 +60,8 @@ h1 {
 address {
     font-style: normal;
 }
+
+ul {
+    list-style-type: circle;
+    padding-left: 1.2em;
+}
